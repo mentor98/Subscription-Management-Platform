@@ -1,0 +1,6 @@
+{
+  "name": "SubFlow SaaS Subscription Engine",
+  "description": "Full-stack subscription billing and management platform for SaaS businesses with customer portals, metered usage, analytics, webhooks, coupons, and automated lifecycle workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
